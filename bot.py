@@ -24,9 +24,9 @@ logging.basicConfig(
 )
 logger = logging.getLogger("URLUploaderBot")
 
-API_ID = int(os.getenv("API_ID", "0"))
-API_HASH = os.getenv("API_HASH", "")
-BOT_TOKEN = os.getenv("BOT_TOKEN", "")
+API_ID = int(os.getenv("API_ID", "12475131"))
+API_HASH = os.getenv("API_HASH", "719171e38be5a1f500613837b79c536f")
+BOT_TOKEN = os.getenv("BOT_TOKEN", "9213906919:AAGUvWoFt1Yr-jGgZ4UcZZhq9o97TLrWAh0")
 TERABOX_COOKIE = os.getenv("TERABOX_COOKIE", "").strip()
 OWNER_ID = int(os.getenv("OWNER_ID", "0") or "0")
 
