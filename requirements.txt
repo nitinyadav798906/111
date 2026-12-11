@@ -1,6 +1,0 @@
-pyrofork>=2.3.0
-tgcrypto>=1.2.5
-yt-dlp>=2025.1.0
-terabox-downloader>=1.8
-aiohttp>=3.10.0
-python-dotenv>=1.0.1
